@@ -1,1 +1,1 @@
-Sitemap: https://locrate.app/sitemap.xml
+Sitemap: https://locrate.wheneverelse.com/sitemap.xml
